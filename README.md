@@ -20,3 +20,7 @@ Este repositório é o primeiro passo para dominar o fluxo de trabalho com Git:
 ## Autor
 
 Celina Loureiro
+
+## Status
+
+🚀 Em desenvolvimento — aprendendo Git e GitHub na prática.
